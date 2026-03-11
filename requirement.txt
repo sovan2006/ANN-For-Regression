@@ -1,0 +1,10 @@
+# 📦 requirements.txt
+
+```txt
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+jupyter
+````
